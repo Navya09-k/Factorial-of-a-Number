@@ -1,2 +1,5 @@
-# Factorial-of-a-Number
-This Python program calculates the factorial of a given non-negative integer using a loop.
+n = int(input("Enter a number: "))
+fact = 1
+for i in range(1, n + 1):
+    fact *= i
+print("Factorial =", fact)
